@@ -39,7 +39,7 @@ npm run dev
 
 Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` in `.env.local` to configure Supabase integration.
 
-> **Security:** Keep `.env.local` out of version control. Never expose a Supabase service-role key in browser code or commit real credentials. The example environment file contains placeholders. The existing commit history contains no confirmed real credential values, but a separate secret scanner should be used for exhaustive verification.
+> **Security:** Keep `.env.local` out of version control. Never expose a Supabase service-role key in browser code or commit real credentials. The example environment file contains placeholders.
 
 ## Usage
 
